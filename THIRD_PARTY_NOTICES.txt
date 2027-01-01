@@ -1,0 +1,32 @@
+PDHConvert - Third-party software notices
+=========================================
+
+PDHConvert includes the open-source components below. The licence files shipped
+by each Python package are in the folders next to this file. The GNU licence
+texts are in gpl-2.0.txt, gpl-3.0.txt, lgpl-2.1.txt and lgpl-3.0.txt.
+
+Pandoc (GPL-2.0-or-later)
+  pandoc.exe is an unmodified, separate program that PDHConvert starts for
+  Markdown and DOCX conversion.
+  Source: https://github.com/jgm/pandoc
+
+Qt and PySide6 (LGPL-3.0)
+  Unmodified DLLs in _internal\PySide6. You may replace them with compatible builds.
+  Source: https://code.qt.io/cgit/pyside/pyside-setup.git/ and https://download.qt.io/official_releases/qt/
+
+libheif and libde265 (LGPL-3.0)
+  Unmodified DLLs used by pi-heif to read HEIC images. You may replace them.
+  Source: https://github.com/strukturag/libheif and https://github.com/strukturag/libde265
+
+img2pdf and fpdf2 (LGPL-3.0)
+  Source: https://gitlab.mister-muffin.de/josch/img2pdf and https://github.com/py-pdf/fpdf2
+
+pikepdf and OCRmyPDF (MPL-2.0)
+  Source: https://github.com/pikepdf/pikepdf and https://github.com/ocrmypdf/OCRmyPDF
+
+You may modify the LGPL components for your own use and reverse engineer
+PDHConvert as far as needed to debug those modifications.
+
+Python, Pillow, pypdf, pypdfium2 (PDFium), pandas, NumPy, openpyxl, MarkItDown,
+Magika, ONNX Runtime, pdfminer.six, Playwright, nbconvert, cryptography, pywin32
+and the remaining packages use permissive licences.
