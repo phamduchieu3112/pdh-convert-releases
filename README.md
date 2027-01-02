@@ -41,3 +41,7 @@ Phần lớn tính năng dùng được ngay. Một số việc dựa vào phầ
 Gửi lỗi hoặc góp ý tại mục [Issues](https://github.com/phamduchieu3112/pdh-convert-releases/issues). Đừng đính kèm tài liệu riêng tư.
 
 Thành phần bên thứ ba được liệt kê trong [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).
+
+## Bản quyền
+
+© Phạm Đức Hiếu. Giữ mọi quyền. PDHConvert miễn phí để sử dụng nhưng không phải mã nguồn mở. Xem [LICENSE](LICENSE) để biết những việc được và không được phép. Các thành phần bên thứ ba thuộc về chủ sở hữu của chúng và theo giấy phép riêng.
